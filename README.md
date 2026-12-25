@@ -2,7 +2,7 @@
 <h3 align="left">Full-Stack Developer, exploring AI/ML & AI Engineering</h3>
 
 <p align="left">
-  Everything I build lives at <a href="https://premthatikonda.xyz"><b>premthatikonda.xyz</b></a>
+  Everything I build lives at <a href="https://www.premthatikonda.site"><b>premthatikonda.site</b></a>
 </p>
 
 ---
@@ -17,7 +17,7 @@
 
 - **[GhostQuery](https://github.com/prem-thatikonda29/ghost-query)** — a hotkey-triggered stealth AI assistant (Rust/Tauri backend, React frontend)
 - **[Breadcrumbs](https://github.com/prem-thatikonda29/breadcrumbs)** — a personal knowledge tool for saving links, notes, and exporting collections as Markdown
-- **[premthatikonda.xyz](https://premthatikonda.xyz/)** — my portfolio, with a RAG chatbot (FastAPI + pgvector + GPT-4o-mini) that answers questions about my work
+- **[premthatikonda.site](https://www.premthatikonda.site/)** — my portfolio, with a RAG chatbot (FastAPI + pgvector + GPT-4o-mini) that answers questions about my work
 - **[SummerHacks 2026](https://www.itm-summerhacks.xyz/)** — organized a 24-hour hackathon at ITM Skills University, 400+ participants, 100+ teams
 
 ### Tools I reach for
